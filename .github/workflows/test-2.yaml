@@ -7,7 +7,7 @@ on:
 
 jobs:
   hello-world-job:
-    runs-on: ubuntu-latest
+    runs-on: arc-runner-set-new
     steps:
       - name: Hello World Step
         run: echo "Hello, World from second repo!"
